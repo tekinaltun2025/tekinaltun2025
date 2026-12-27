@@ -1,6 +1,8 @@
-# tekinaltun2025 👋
+# Tekin Altun 👋
 
-**AI Engineer** · Turkish LLM, local AI & voice assistant specialist · Open Source Contributor
+**Manager of Artificial Intelligence Solutions and Software Development @ [Turkcell Global Bilgi](https://globalbilgi.com.tr)**
+
+Turkish LLM · Local AI · Voice assistants · Open source tools
 
 ## 🔭 Currently Working On
 
@@ -19,12 +21,13 @@
 
 ## ⭐ Featured Projects
 
-| Project | What it does | Link |
-|---|---|---|
-| [Tekno-LLM-Router](https://github.com/tekinaltun2025/Tekno-LLM-Router) | One local API endpoint for every AI application | [Repo](https://github.com/tekinaltun2025/Tekno-LLM-Router) |
-| [llama-manager](https://github.com/tekinaltun2025/llama-manager) | Web studio for llama.cpp GGUF models | [Repo](https://github.com/tekinaltun2025/llama-manager) |
-| [llm-benchmark-platform](https://github.com/tekinaltun2025/llm-benchmark-platform) | AI Benchmark & Leaderboard Platform | [Repo](https://github.com/tekinaltun2025/llm-benchmark-platform) |
-| [Diji_Voice_Assistant](https://github.com/tekinaltun2025/Diji_Voice_Assistant) | Fully local Turkish-first voice assistant | [Repo](https://github.com/tekinaltun2025/Diji_Voice_Assistant) |
+| Project | What it does |
+|---|---|
+| [Tekno-LLM-Router](https://github.com/tekinaltun2025/Tekno-LLM-Router) | One local API endpoint for every AI application |
+| [llama-manager](https://github.com/tekinaltun2025/llama-manager) | Web studio for llama.cpp GGUF models |
+| [llm-benchmark-platform](https://github.com/tekinaltun2025/llm-benchmark-platform) | AI Benchmark & Leaderboard Platform |
+| [Diji_Voice_Assistant](https://github.com/tekinaltun2025/Diji_Voice_Assistant) | Fully local Turkish-first voice assistant |
+| [Kickside](https://github.com/tekinaltun2025/Kickside) | GNOME Shell extension with an AI assistant panel |
 
 ## 📚 All Repositories
 
@@ -32,4 +35,6 @@ Browse all repositories: https://github.com/tekinaltun2025
 
 ## 📬 Contact
 
+- LinkedIn: [tekinaltun](https://www.linkedin.com/in/tekinaltun/)
+- X: [@tekinaltun](https://x.com/tekinaltun)
 - GitHub: [@tekinaltun2025](https://github.com/tekinaltun2025)
