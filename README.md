@@ -33,6 +33,15 @@ Turkish LLM · Local AI · Voice assistants · Open source tools
 
 Browse all repositories: https://github.com/tekinaltun2025
 
+## 🌐 Websites
+
+| Site | What it does |
+|---|---|
+| [sarjfiyat.com.tr](https://sarjfiyat.com.tr) | Türkiye'deki 55 şarj operatörünün güncel AC/DC elektrikli araç şarj fiyatlarını karşılaştırma |
+| [spokai.com.tr](https://spokai.com.tr) | Yapay zeka destekli video stüdyosu: senaryo, seslendirme ve stok görüntüden YouTube videosu |
+| [ruyadagormek.com.tr](https://ruyadagormek.com.tr) | Yapay zeka ile dini, İslami ve psikolojik rüya tabirleri |
+| [gamesbox.com.tr](https://gamesbox.com.tr) | Roblox Türkiye VPN ve indirme rehberi |
+
 ## 📬 Contact
 
 - LinkedIn: [tekinaltun](https://www.linkedin.com/in/tekinaltun/)
